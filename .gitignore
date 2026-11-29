@@ -26,3 +26,7 @@ tests/Automation-Practice/
 # Personal documents
 downloads/Offer_Letter_Arun.pdf
 
+
+# Playwright MCP & docs
+.playwright-mcp/
+docs/
