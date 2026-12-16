@@ -30,3 +30,7 @@ downloads/Offer_Letter_Arun.pdf
 # Playwright MCP & docs
 .playwright-mcp/
 docs/
+
+# Saved browser storage state (contains tokens)
+Auth/
+*.josn
